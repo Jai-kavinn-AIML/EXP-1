@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | jai kavinn.J.S | **Reg. No.:** | 26009844 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |11/12/2026 | **Batch / Section:** | 26ODJ102|
 
 ---
 
